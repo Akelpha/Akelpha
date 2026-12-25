@@ -1,11 +1,13 @@
 <h1 align="center">Hi 👋, I'm Keren Nzira</h1>
 <h3 align="center">A passionate IT girl in Morocco(I'm Congolese BTW)</h3>
 
-- 🌱 I’m currently learning **python and C**
+- 🌱 I’m currently learning **Python, C and C++**
 
 - 📫 How to reach me **kerennzira@icloud.com**
 
 - ⚡ Fun fact **I don't know what to do in IT**
+
+  Maybe,Robotics
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
